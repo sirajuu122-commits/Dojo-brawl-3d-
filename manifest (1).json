@@ -1,0 +1,17 @@
+{
+  "name": "Dojo Brawl 3D - Realistic Edition",
+  "short_name": "Dojo Brawl",
+  "description": "Realistic 3D martial arts dojo fighting game",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0d0907",
+  "theme_color": "#8b0000",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
